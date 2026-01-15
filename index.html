@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hevea Arena</title>
+  <meta name="description" content="Hevea Arena" />
+
+    <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo-only.png" />
+  <link rel="shortcut icon" href="images/logo-only.png" type="image/png" />
+  <link rel="apple-touch-icon" href="images/logo-only.png" />
+
+  <!-- Google Fonts: Teko (display) + Inter (UI/body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Site JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="wash" aria-hidden="true"></div>
+  <div class="gridfx" aria-hidden="true"></div>
+  <div class="ribbon"></div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-grid">
+      <div class="header-left">
+      </div>
+      <a href="#home" class="header-logo" aria-label="Hevea Arena — Home">
+        <img src="images/logo-only.png" alt="Hevea Arena logo" />
+      </a>
+
+      <div class="header-right">
+        <!-- Dark/Light Icon Toggle -->
+        <label class="theme-toggle theme-toggle--icon" title="Toggle dark mode">
+          <input id="themeSwitch" type="checkbox" aria-label="Toggle dark mode" />
+          <!-- Sun icon -->
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5a1 1 0 0 0 1-1V2.75a1 1 0 1 0-2 0V4a1 1 0 0 0 1 1Zm0 17a1 1 0 0 0-1 1v1.25a1 1 0 1 0 2 0V23a1 1 0 0 0-1-1ZM5 12a1 1 0 0 0-1-1H2.75a1 1 0 1 0 0 2H4a1 1 0 0 0 1-1Zm17 0a1 1 0 0 0 1-1h1.25a1 1 0 1 0 0 2H23a1 1 0 0 0-1-1Zm-3.182-6.182a1 1 0 0 0 0-1.414l-.884-.884a1 1 0 1 0-1.414 1.414l.884.884a1 1 0 0 0 1.414 0ZM6.596 19.404a1 1 0 0 0 0 1.414l.884.884a1 1 0 1 0 1.414-1.414l-.884-.884a1 1 0 0 0-1.414 0Zm10.722 2.298a1 1 0 0 0 1.414 0l.884-.884a1 1 0 1 0-1.414-1.414l-.884.884a1 1 0 0 0 0 1.414ZM7.48 6.48a1 1 0 0 0-1.414-1.414l-.884.884a1 1 0 1 0 1.414 1.414l.884-.884ZM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/>
+          </svg>
+          <!-- Moon icon -->
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.1 14.47A8.5 8.5 0 0 1 9.53 2.9a.75.75 0 0 0-1.06-.86A10 10 0 1 0 22 15.5a.75.75 0 0 0-.9-1.03Z"/>
+          </svg>
+        </label>
+
+        <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer (panel) -->
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile menu" aria-hidden="true">
+      <div class="drawer-panel" id="drawerPanel">
+        <a href="#teams">Relations</a>
+        <a href="events.html">Events</a>
+        <a href="#facilities">Facilities</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HOME (HERO background video) ===== -->
+  <main id="home" class="hero">
+    <div class="video-bg" id="videoLayer">
+      <video id="heroVideo" playsinline autoplay muted loop preload="metadata">
+        <source src="videos/background-vid.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="container hero-inner">
+      <section class="reveal">
+        <h1 class="hero-title">HEVEA ARENA</h1>
+        <p class="lead">Feel Sporty, Enjoy Naturally</p>
+        <div class="btns">
+          <a class="btn primary" href="#facilities">Explore Facilities</a>
+          <a class="btn" href="#events">See Events</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="container">
+    <h2 class="section-title reveal">Welcome</h2>
+
+    <div class="about-section">
+      <!-- About Us -->
+      <div class="about-block reveal about-us">
+        <figure class="media">
+          <img src="images/about.jpg" alt="About Hevea Arena">
+        </figure>
+        <div class="copy about-copy">
+          <h3 class="about-title">We operate & manage Hevea Arena</h3>
+          <p>HSA Sdn. Bhd. is a sports facility management company operating at the Malaysian Rubber Board in Sg. Buloh. In July 2023, HSA assumed the management of the sports facilities at the Malaysian Rubber Board from TSEPLT, rebranding the entire Tigre Arena to “HEVEA ARENA”.</p>
+        </div>
+      </div>
+
+      <!-- Vision -->
+      <div class="about-block reveal about-vision flip">
+        <figure class="media">
+          <img src="images/vision.jpg" alt="Vision">
+        </figure>
+        <div class="copy about-copy">
+          <h3 class="about-title">Our Vision</h3>
+          <p>To be the leading provider of sports and recreation facility services in Malaysia.</p>
+        </div>
+      </div>
+
+      <!-- Mission -->
+      <div class="about-block reveal about-mission">
+        <figure class="media">
+          <img src="images/mission.jpg" alt="Mission">
+        </figure>
+        <div class="copy about-copy">
+          <h3 class="about-title">Our Mission</h3>
+          <ul>
+            <li>To manage sports and recreation facilities with efficiency and systematic precision.</li>
+            <li>To provide a safe and secure sporting environment.</li>
+            <li>To ensure the provision of high-quality sports infrastructure for all users.</li>
+            <li>To preserve the natural ecosystem for the benefit of all.</li>
+            <li>To be the premier family-friendly field sports centre.</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+
+      <!-- ===== LOCATION (centered standalone) ===== -->
+      <div class="about-block reveal about-location-full">
+        <div class="about-location-inner">
+          <h3 class="about-title">LOCATION</h3>
+
+          <p class="about-location-address">
+            1, Jalan Hevea, Pju 4, 40160 Petaling Jaya, Selangor, Malaysia
+            (<a class="map-link" href="https://maps.app.goo.gl/D7VUs7Hx31dSkecX8" target="_blank" rel="noopener noreferrer">
+              Open in Google Maps
+            </a>)
+          </p>
+
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.747053828438!2d101.5575552!3d3.161227899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4f002075e833%3A0xc7f346653777ce91!2sHevea%20Arena%20RRIM!5e0!3m2!1sen!2skr!4v1761660811346!5m2!1sen!2skr"
+              style="border:0; width:100%; aspect-ratio:16/9; border-radius:12px;"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS (Marquee) ===== -->
+  <section class="container" id="showcase">
+    <h2 class="section-title reveal">Highlights</h2>
+    <div class="hl-marquee" id="hlMarquee" aria-label="Hevea Arena highlights">
+      <div class="hl-track" id="hlTrack">
+        <figure class="hl-item"><img src="images/img1.jpg" alt="Highlight 1"></figure>
+        <figure class="hl-item"><img src="images/img2.jpg" alt="Highlight 2"></figure>
+        <figure class="hl-item"><img src="images/img3.jpg" alt="Highlight 3"></figure>
+        <figure class="hl-item"><img src="images/img4.jpg" alt="Highlight 4"></figure>
+        <figure class="hl-item"><img src="images/img5.jpg" alt="Highlight 5"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNERS ===== -->
+  <section id="partners" class="sp-bleed">
+    <div class="container">
+      <h2 class="section-title reveal" style="color:#0b1220;text-shadow:none;">STRATEGIC PARTNERS</h2>
+      <div class="sp-wrap reveal">
+        <div class="sp-marquee" id="partnersMarquee" aria-label="Hevea Arena strategic partners">
+          <div class="sp-track" id="partnersTrack">
+            <img class="sp-logo" src="images/part1.png" alt="part1">
+            <img class="sp-logo" src="images/part2.png" alt="part2">
+            <img class="sp-logo" src="images/part3.png" alt="part3">
+            <img class="sp-logo" src="images/part4.png" alt="part4">
+            <img class="sp-logo" src="images/part5.png" alt="part5">
+            <img class="sp-logo" src="images/part6.png" alt="part6">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container foot">
+      <span>&copy; <span id="yr"></span> Hevea Arena</span>
+      <nav class="foot-social" aria-label="Social media">
+        <a href="https://www.facebook.com/profile.php?id=61555895865147" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <img src="images/soc1.png" alt="Facebook" />
+        </a>
+        <a href="https://www.instagram.com/hevea.arena?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <img src="images/soc2.png" alt="Instagram" />
+        </a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
